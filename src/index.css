@@ -1,0 +1,10 @@
+body {
+  min-width: 100vw;
+  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+  scroll-behavior: smooth;
+  color: #000000;
+  padding: 0;
+  margin: 0;
+}
+

@@ -1,0 +1,28 @@
+#service {
+  padding-top: 50px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#service p {
+  max-width: 550px;
+  font-weight: 550;
+}
+
+.list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.list h3 {
+  border: 1px solid #7d7d7d;
+  border-radius: 9999px;
+  width: 330px;
+  padding: 20px 8px 20px 8px;
+  font-weight: 550;
+  transition: all 300ms;
+}

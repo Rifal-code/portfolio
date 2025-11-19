@@ -1,0 +1,94 @@
+.heading-text {
+  position: relative;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.title {
+  position: relative;
+  overflow: hidden;
+  font-size: 7.5rem;
+  font-weight: 550;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.shadow-text::before,
+.shadow-text::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 20%;
+  height: 100%;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.shadow-text::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.71), transparent);
+}
+
+.shadow-text::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(255, 255, 255, 0.71), transparent);
+}
+
+.container {
+  display: flex;
+  align-items: start;
+  justify-content: space-evenly;
+  overflow: visible;
+  width: 100vw;
+}
+
+.figure-text h3 {
+  font-weight: 550;
+  padding-bottom: 15px;
+}
+
+.arrow {
+  border: 1px solid #7d7d7d;
+  border-radius: 9999px;
+  color: black;
+  padding: 20px;
+  height: 30px;
+  width: 30px;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 300ms;
+}
+
+.avatar {
+  position: relative;
+  overflow: visible;
+}
+
+.avatar img {
+  margin-top: -48px;
+  height: 480px;
+  width: 410px;
+  left: 50%;
+  z-index: 10;
+  overflow: visible;
+}
+
+.second-text {
+  text-align: right;
+  max-width: 300px;
+  height: 500px;
+}
+
+.second-text p {
+  font-weight: 550;
+}
+
+.second-text div {
+  margin-top: 7rem;
+}
+
+.second-text div h4 {
+  font-weight: 550;
+}
